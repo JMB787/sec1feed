@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+<head><title>Cybersecurity sources</title></head>
+<body>
+<outline text="Vulnerabilities &amp; Advisories" title="Vulnerabilities &amp; Advisories">
+  <outline type="rss" text="CISA Advisories" title="CISA Advisories" xmlUrl="https://www.cisa.gov/cybersecurity-advisories/all.xml"/>
+  <outline type="rss" text="Zero Day Initiative" title="Zero Day Initiative" xmlUrl="https://www.zerodayinitiative.com/rss/published/"/>
+  <outline type="rss" text="Google Project Zero" title="Google Project Zero" xmlUrl="https://googleprojectzero.blogspot.com/feeds/posts/default"/>
+  <outline type="rss" text="Microsoft Security Blog" title="Microsoft Security Blog" xmlUrl="https://www.microsoft.com/en-us/security/blog/feed/"/>
+</outline>
+<outline text="Breaking News &amp; Breaches" title="Breaking News &amp; Breaches">
+  <outline type="rss" text="Krebs on Security" title="Krebs on Security" xmlUrl="https://krebsonsecurity.com/feed/"/>
+  <outline type="rss" text="BleepingComputer" title="BleepingComputer" xmlUrl="https://www.bleepingcomputer.com/feed/"/>
+  <outline type="rss" text="The Hacker News" title="The Hacker News" xmlUrl="https://feeds.feedburner.com/TheHackersNews"/>
+  <outline type="rss" text="The Record" title="The Record" xmlUrl="https://therecord.media/feed"/>
+  <outline type="rss" text="SecurityWeek" title="SecurityWeek" xmlUrl="https://feeds.feedburner.com/securityweek"/>
+  <outline type="rss" text="Dark Reading" title="Dark Reading" xmlUrl="https://www.darkreading.com/rss.xml"/>
+  <outline type="rss" text="Schneier on Security" title="Schneier on Security" xmlUrl="https://www.schneier.com/feed/atom/"/>
+</outline>
+<outline text="Threat Intel &amp; Research" title="Threat Intel &amp; Research">
+  <outline type="rss" text="SANS Internet Storm Center" title="SANS Internet Storm Center" xmlUrl="https://isc.sans.edu/rssfeed.xml"/>
+  <outline type="rss" text="Cisco Talos" title="Cisco Talos" xmlUrl="https://blog.talosintelligence.com/rss/"/>
+  <outline type="rss" text="Unit 42" title="Unit 42" xmlUrl="https://unit42.paloaltonetworks.com/feed/"/>
+  <outline type="rss" text="Securelist (Kaspersky)" title="Securelist (Kaspersky)" xmlUrl="https://securelist.com/feed/"/>
+  <outline type="rss" text="Sophos News" title="Sophos News" xmlUrl="https://news.sophos.com/en-us/feed/"/>
+  <outline type="rss" text="The DFIR Report" title="The DFIR Report" xmlUrl="https://thedfirreport.com/feed/"/>
+  <outline type="rss" text="Huntress Blog" title="Huntress Blog" xmlUrl="https://www.huntress.com/blog/rss.xml"/>
+</outline>
+<outline text="Red Team &amp; Offensive" title="Red Team &amp; Offensive">
+  <outline type="rss" text="PortSwigger Research" title="PortSwigger Research" xmlUrl="https://portswigger.net/research/rss"/>
+  <outline type="rss" text="SpecterOps" title="SpecterOps" xmlUrl="https://posts.specterops.io/feed"/>
+  <outline type="rss" text="Rapid7 Blog" title="Rapid7 Blog" xmlUrl="https://blog.rapid7.com/rss/"/>
+  <outline type="rss" text="Exploit-DB" title="Exploit-DB" xmlUrl="https://www.exploit-db.com/rss.xml"/>
+</outline>
+</body>
+</opml>

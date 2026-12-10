@@ -1,0 +1,28 @@
+[
+  {"name": "CISA Advisories", "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml", "category": "Vulnerabilities & Advisories"},
+  {"name": "CISA Known Exploited Vulnerabilities", "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json", "type": "kev", "category": "Vulnerabilities & Advisories"},
+  {"name": "Zero Day Initiative", "url": "https://www.zerodayinitiative.com/rss/published/", "category": "Vulnerabilities & Advisories"},
+  {"name": "Google Project Zero", "url": "https://googleprojectzero.blogspot.com/feeds/posts/default", "category": "Vulnerabilities & Advisories"},
+  {"name": "Microsoft Security Blog", "url": "https://www.microsoft.com/en-us/security/blog/feed/", "category": "Vulnerabilities & Advisories"},
+
+  {"name": "Krebs on Security", "url": "https://krebsonsecurity.com/feed/", "category": "Breaking News & Breaches"},
+  {"name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/feed/", "category": "Breaking News & Breaches"},
+  {"name": "The Hacker News", "url": "https://feeds.feedburner.com/TheHackersNews", "category": "Breaking News & Breaches"},
+  {"name": "The Record", "url": "https://therecord.media/feed", "category": "Breaking News & Breaches"},
+  {"name": "SecurityWeek", "url": "https://feeds.feedburner.com/securityweek", "category": "Breaking News & Breaches"},
+  {"name": "Dark Reading", "url": "https://www.darkreading.com/rss.xml", "category": "Breaking News & Breaches"},
+  {"name": "Schneier on Security", "url": "https://www.schneier.com/feed/atom/", "category": "Breaking News & Breaches"},
+
+  {"name": "SANS Internet Storm Center", "url": "https://isc.sans.edu/rssfeed.xml", "category": "Threat Intel & Research"},
+  {"name": "Cisco Talos", "url": "https://blog.talosintelligence.com/rss/", "category": "Threat Intel & Research"},
+  {"name": "Unit 42", "url": "https://unit42.paloaltonetworks.com/feed/", "category": "Threat Intel & Research"},
+  {"name": "Securelist (Kaspersky)", "url": "https://securelist.com/feed/", "category": "Threat Intel & Research"},
+  {"name": "Sophos News", "url": "https://news.sophos.com/en-us/feed/", "category": "Threat Intel & Research"},
+  {"name": "The DFIR Report", "url": "https://thedfirreport.com/feed/", "category": "Threat Intel & Research"},
+  {"name": "Huntress Blog", "url": "https://www.huntress.com/blog/rss.xml", "category": "Threat Intel & Research"},
+
+  {"name": "PortSwigger Research", "url": "https://portswigger.net/research/rss", "category": "Red Team & Offensive"},
+  {"name": "SpecterOps", "url": "https://posts.specterops.io/feed", "category": "Red Team & Offensive"},
+  {"name": "Rapid7 Blog", "url": "https://blog.rapid7.com/rss/", "category": "Red Team & Offensive"},
+  {"name": "Exploit-DB", "url": "https://www.exploit-db.com/rss.xml", "category": "Red Team & Offensive"}
+]
