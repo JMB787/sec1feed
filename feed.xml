@@ -3,11 +3,20 @@
 <channel>
 <title>Daily Cybersecurity Feed</title>
 <link>https://JMB787.github.io/sec1feed/feed.xml</link>
-<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-12 04:14 UTC.</description>
+<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-12 07:52 UTC.</description>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 04:14:03 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 07:52:56 +0000</lastBuildDate>
 <ttl>720</ttl>
 <atom:link href="https://JMB787.github.io/sec1feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Beyond patching: Protecting your business against AI-enabled attacks like ARTEX</title>
+<link>https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/</link>
+<guid isPermaLink="false">06c4975927d2b203a06e2802b9f3b31e7688886f</guid>
+<pubDate>Sat, 12 Dec 2026 03:20:24 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/">Microsoft Security Blog</source>
+<description>[Microsoft Security Blog] Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan, adapt, and act with limited human intervention. The post Beyond patching: Protecting your business against AI-enabled attacks like ARTEX appeared first on Microsoft Security Blog .</description>
+</item>
 <item>
 <title>Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean</title>
 <link>https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html</link>
@@ -1348,15 +1357,6 @@
 <category>Threat Intel &amp; Research</category>
 <source url="https://www.huntress.com/blog/drupal-webshell-attack">Huntress Blog</source>
 <description>[Huntress Blog] Drupal admin login led to a fake module, a webshell, and a Microsoft 365 AiTM phishing page on the victim's own site. See the chain and how to stop it.</description>
-</item>
-<item>
-<title>AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity</title>
-<link>https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html</link>
-<guid isPermaLink="false">13ecd387d232b53b4286f3bfcfb98d5f4dd61a63</guid>
-<pubDate>Wed, 09 Dec 2026 12:03:32 +0000</pubDate>
-<category>Breaking News &amp; Breaches</category>
-<source url="https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html">Schneier on Security</source>
-<description>[Schneier on Security] This essay originally appeared in The Guardian . It’s been a crazy week for cryptography and AI. For those who aren’t following the details, cryptography is the complex mathematics of modern secret codes. It’s what lets us do email, banking and other transactions knowing our messages won’t be intercepted in transit. Getting that math right underpins pretty much all of computer security, which affects every aspect of our digital lives. And the same AI systems that have been producing…</description>
 </item>
 </channel>
 </rss>
