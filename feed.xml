@@ -3,11 +3,245 @@
 <channel>
 <title>Daily Cybersecurity Feed</title>
 <link>https://JMB787.github.io/sec1feed/feed.xml</link>
-<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-11 13:59 UTC.</description>
+<description>Daily merged cybersecurity news, advisories, threat intel and offensive research. Updated 2026-12-12 04:14 UTC.</description>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 13:59:44 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 04:14:03 +0000</lastBuildDate>
 <ttl>720</ttl>
 <atom:link href="https://JMB787.github.io/sec1feed/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean</title>
+<link>https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html</link>
+<guid isPermaLink="false">a418d841b0ca98b7e7d707eb540506016fa87ec5</guid>
+<pubDate>Fri, 11 Dec 2026 22:06:33 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html">Schneier on Security</source>
+<description>[Schneier on Security] Nice photo . As usual, you can also use this squid post to talk about the security stories in the news that I haven’t covered. Blog moderation policy.</description>
+</item>
+<item>
+<title>Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance</title>
+<link>https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/</link>
+<guid isPermaLink="false">027ed7cfdb3757add4046143409f8d5503367187</guid>
+<pubDate>Fri, 11 Dec 2026 21:40:18 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/">Microsoft Security Blog</source>
+<description>[Microsoft Security Blog] Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance appeared first on Microsoft Security Blog .</description>
+</item>
+<item>
+<title>CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says</title>
+<link>https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies</link>
+<guid isPermaLink="false">170d055c0731344923047b46db9381a58383b0d5</guid>
+<pubDate>Fri, 11 Dec 2026 21:22:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies">The Record</source>
+<description>[The Record] The report focuses on the agency’s Continuous Diagnostics and Mitigation (CDM) program, which provides “continuous monitoring, diagnostic and mitigation tools to strengthen the security posture” of covered federal agencies’ systems and computer networks.</description>
+</item>
+<item>
+<title>International Police Take Down Chaos Ransomware, Arrest 4</title>
+<link>https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4</link>
+<guid isPermaLink="false">7576f24162a6100344d4a04d06a7f10121e34b53</guid>
+<pubDate>Fri, 11 Dec 2026 21:13:30 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4">Dark Reading</source>
+<description>[Dark Reading] It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.</description>
+</item>
+<item>
+<title>Cyberattack on investment giant Principal bars millions from accessing retirement accounts</title>
+<link>https://therecord.media/principal-investments-cyberattack-disruption-for-customers</link>
+<guid isPermaLink="false">8df47c6e1f14b2ae2c9d0d132495749554002e2b</guid>
+<pubDate>Fri, 11 Dec 2026 21:02:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/principal-investments-cyberattack-disruption-for-customers">The Record</source>
+<description>[The Record] After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.</description>
+</item>
+<item>
+<title>[!] Ryanair data breach at payment provider impacts 500,000 passengers</title>
+<link>https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/</link>
+<guid isPermaLink="false">4de1312a6e4ea17490c2b0ccf161c469996e1820</guid>
+<pubDate>Fri, 11 Dec 2026 20:16:48 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/">BleepingComputer</source>
+<description>[BleepingComputer] Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]</description>
+</item>
+<item>
+<title>Think tank rejects idea of Cyber Force, saying it would ‘create new seams’</title>
+<link>https://therecord.media/nasem-report-rejects-idea-cyber-force</link>
+<guid isPermaLink="false">9def35a31bcaf6d127e95ecccb8ae8e449a7aefa</guid>
+<pubDate>Fri, 11 Dec 2026 19:44:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/nasem-report-rejects-idea-cyber-force">The Record</source>
+<description>[The Record] The National Academies of Sciences, Engineering, and Medicine (NASEM) said it "recommends adopting workforce and acquisition reforms but recommends against starting a new cyber service."</description>
+</item>
+<item>
+<title>Logitech Harmony cloud outage leaves TV remotes unusable for days</title>
+<link>https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/</link>
+<guid isPermaLink="false">30ed5b6cb3a677d41c257a3d01024f625553ccf0</guid>
+<pubDate>Fri, 11 Dec 2026 19:28:28 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/">BleepingComputer</source>
+<description>[BleepingComputer] Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]</description>
+</item>
+<item>
+<title>NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon "Green", (Fri, Dec 11th)</title>
+<link>https://isc.sans.edu/diary/rss/33616</link>
+<guid isPermaLink="false">b639bf07d0081fe058e9ccd43474d80bccaed202</guid>
+<pubDate>Fri, 11 Dec 2026 18:57:58 +0000</pubDate>
+<category>Threat Intel &amp; Research</category>
+<source url="https://isc.sans.edu/diary/rss/33616">SANS Internet Storm Center</source>
+<description>[SANS Internet Storm Center] We decided to move the Infocon back to "Green". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. At this point, "NemesIIS", "IIS2Bleed," and related issues have reached "steady state". We will keep monitoring and may move back to "Yellow" if there are significant new developments.</description>
+</item>
+<item>
+<title>US Labor Department coordinating with states after cyberattacks on unemployment systems</title>
+<link>https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident</link>
+<guid isPermaLink="false">2c53f46bb35d5397a0a4d2ee0195522fa4e08bd7</guid>
+<pubDate>Fri, 11 Dec 2026 18:55:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident">The Record</source>
+<description>[The Record] The Department of Labor told Recorded Future News that it is coordinating with multiple state agencies to address the outages, which were first reported on Thursday.</description>
+</item>
+<item>
+<title>[!] NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys</title>
+<link>https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys</link>
+<guid isPermaLink="false">cd1b6540d11ada6296da03b7c62829cd9be67ba9</guid>
+<pubDate>Fri, 11 Dec 2026 18:26:41 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys">Dark Reading</source>
+<description>[Dark Reading] The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.</description>
+</item>
+<item>
+<title>GitHub Tightens Security For Development Workflows, But Threats Persist</title>
+<link>https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist</link>
+<guid isPermaLink="false">9a083be75ede1562e93b73ca686eb72b9f26a093</guid>
+<pubDate>Fri, 11 Dec 2026 18:24:17 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist">Dark Reading</source>
+<description>[Dark Reading] Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.</description>
+</item>
+<item>
+<title>Czech government shuts down IT systems to contain cyberattack</title>
+<link>https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/</link>
+<guid isPermaLink="false">3e6a960f865fa76a00a3d227ab4df3734a4d1594</guid>
+<pubDate>Fri, 11 Dec 2026 18:20:25 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/">BleepingComputer</source>
+<description>[BleepingComputer] The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as "very serious and powerful." [...]</description>
+</item>
+<item>
+<title>[!] Unpatched critical orjson Python library flaws allow code execution</title>
+<link>https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/</link>
+<guid isPermaLink="false">77674185e21a0d08dd986678c6f2d15bdf125022</guid>
+<pubDate>Fri, 11 Dec 2026 17:48:35 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/">BleepingComputer</source>
+<description>[BleepingComputer] Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]</description>
+</item>
+<item>
+<title>FL Studio tells users 'please update' to fix code execution flaw</title>
+<link>https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/</link>
+<guid isPermaLink="false">8102d41cb9dfc3df4b93250458ab3606ab1e5f3c</guid>
+<pubDate>Fri, 11 Dec 2026 17:30:58 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/">BleepingComputer</source>
+<description>[BleepingComputer] Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted .flp project file can run code on a user's computer. The company says it had never seen a malicious project file until late 2026. [...]</description>
+</item>
+<item>
+<title>Police seize Chaos ransomware sites, confirm link to BlackSuit</title>
+<link>https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/</link>
+<guid isPermaLink="false">3dc86ab79ec490e72e320eb36448baae95d6a5d2</guid>
+<pubDate>Fri, 11 Dec 2026 17:09:20 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/">BleepingComputer</source>
+<description>[BleepingComputer] In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]</description>
+</item>
+<item>
+<title>ShadowWraith &amp; FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal</title>
+<link>https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/</link>
+<guid isPermaLink="false">ecb5d6b9d6c39330142187e96e9d75c6e4d9bf1d</guid>
+<pubDate>Fri, 11 Dec 2026 17:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/">Microsoft Security Blog</source>
+<description>[Microsoft Security Blog] To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation to maintain persistence and increase the complexity of analysis and detection. The post ShadowWraith &amp; FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal appeared first on Microsoft Security…</description>
+</item>
+<item>
+<title>Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data</title>
+<link>https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html</link>
+<guid isPermaLink="false">ebb69547bdd2af6d48d924097013f4c21fcbc1a5</guid>
+<pubDate>Fri, 11 Dec 2026 16:41:37 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html">The Hacker News</source>
+<description>[The Hacker News] Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve</description>
+</item>
+<item>
+<title>Vulnerabilities in six countries’ immigration systems allow broad access to passports</title>
+<link>https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare</link>
+<guid isPermaLink="false">d2ceeede0576e6bea6480c75d66ec61b08a4bf64</guid>
+<pubDate>Fri, 11 Dec 2026 16:28:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare">The Record</source>
+<description>[The Record] Researcher Eaton Zveare breached the passport systems of six countries and posted information about the vulnerabilities he exploited, as well as redacted images from celebrities' and politicians' passports.</description>
+</item>
+<item>
+<title>[!] Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero</title>
+<link>https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero</link>
+<guid isPermaLink="false">1c87d883c97a6172f6357cc515ab5d8965dd0c37</guid>
+<pubDate>Fri, 11 Dec 2026 16:27:18 +0000</pubDate>
+<category>Red Team &amp; Offensive</category>
+<source url="https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero">Rapid7 Blog</source>
+<description>[Rapid7 Blog] Overview On December 8, 2026, Microsoft published a security advisory for CVE-2026-142748 (NemesIIS), a critical unauthenticated remote code execution vulnerability affecting ASP.NET on Microsoft .NET Framework (CVSSv3.1 9.8, CWE-94). Following reports of in-the-wild exploitation on December 9 and its addition to the CISA Known Exploited Vulnerabilities (KEV) catalog, Rapid7 observed active exploitation across customer environments. Rapid7’s existing behavioral detections identified and…</description>
+</item>
+<item>
+<title>In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban</title>
+<link>https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/</link>
+<guid isPermaLink="false">cd207879cd82ac433f3ec6cf5982c2053e27ac8e</guid>
+<pubDate>Fri, 11 Dec 2026 15:25:18 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/">SecurityWeek</source>
+<description>[SecurityWeek] Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac malware. The post In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>Telecom is a Production System: Closing the Enterprise Security Blind Spot</title>
+<link>https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/</link>
+<guid isPermaLink="false">23ad25e8c43287ce1241519944261915cc40c683</guid>
+<pubDate>Fri, 11 Dec 2026 15:01:11 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/">BleepingComputer</source>
+<description>[BleepingComputer] Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as critical infrastructure and how to defend against threats at the carrier level. [...]</description>
+</item>
+<item>
+<title>Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?</title>
+<link>https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/</link>
+<guid isPermaLink="false">399576bf4c54457d1f8ac99d116a95585ca0c3f7</guid>
+<pubDate>Fri, 11 Dec 2026 14:15:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/">SecurityWeek</source>
+<description>[SecurityWeek] Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover. The post Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time? appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption</title>
+<link>https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/</link>
+<guid isPermaLink="false">3e4f10e5f061fc81a89d93ab3f8e8fee2ffae617</guid>
+<pubDate>Fri, 11 Dec 2026 14:00:00 +0000</pubDate>
+<category>Breaking News &amp; Breaches</category>
+<source url="https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/">SecurityWeek</source>
+<description>[SecurityWeek] Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic infrastructure. The post IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption appeared first on SecurityWeek .</description>
+</item>
+<item>
+<title>Shadow AI: How MSPs Lead the AI Security Conversation</title>
+<link>https://www.huntress.com/blog/shadow-ai-msp-security-conversation</link>
+<guid isPermaLink="false">6da7bc3e62347d75121d0c23b1f2e4fcc69b5502</guid>
+<pubDate>Fri, 11 Dec 2026 14:00:00 +0000</pubDate>
+<category>Threat Intel &amp; Research</category>
+<source url="https://www.huntress.com/blog/shadow-ai-msp-security-conversation">Huntress Blog</source>
+<description>[Huntress Blog] Shadow AI is putting your clients' data at risk. Learn how MSPs can start the AI governance conversation and become the guardrail clients need.</description>
+</item>
+<item>
+<title>2027 Cybersecurity Predictions: AI, Attackers, and Exposure</title>
+<link>https://www.rapid7.com/blog/post/it-2027-cybersecurity-predictions-ai-attackers-exposure</link>
+<guid isPermaLink="false">08d016a635fd9210cd1a563b062e3a35b0abc460</guid>
+<pubDate>Fri, 11 Dec 2026 14:00:00 +0000</pubDate>
+<category>Red Team &amp; Offensive</category>
+<source url="https://www.rapid7.com/blog/post/it-2027-cybersecurity-predictions-ai-attackers-exposure">Rapid7 Blog</source>
+<description>[Rapid7 Blog] As AI gains more authority inside organizations and accelerates vulnerability discovery, security leaders face decisions that reach well beyond adopting new technology. They need to establish what automated systems can do, recognize attacks carried out through legitimate access, and respond to emerging vulnerabilities without creating unnecessary disruption. Rapid7’s 2027 Security Predictions webinar brought together Sabeen Malik, Christiaan Beek, and Rik Ferguson, hosted by cybersecurity…</description>
+</item>
 <item>
 <title>Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers</title>
 <link>https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html</link>
@@ -88,6 +322,15 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html">The Hacker News</source>
 <description>[The Hacker News] The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review. That information sat in the company's</description>
+</item>
+<item>
+<title>[!] CISA Adds One Known Exploited Vulnerability to Catalog</title>
+<link>https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog</link>
+<guid isPermaLink="false">20ef2bc2d6b4aa2bca53cce75b6c12d119f1d41c</guid>
+<pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog">CISA Advisories</source>
+<description>[CISA Advisories] CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal…</description>
 </item>
 <item>
 <title>[!] Avant Data Breach Impacts Close to 11 Million People</title>
@@ -243,6 +486,15 @@
 <description>[The Hacker News] Attackers are using a malicious Chrome extension to take over online banking sessions and quietly reroute victims' money, the Milan-based fraud-prevention company Cleafy said this week. The kit, which the company calls WalletLink, runs inside the browser on a victim's Windows computer and changes the recipient, and sometimes the amount, of a transfer the victim makes themselves. It is also</description>
 </item>
 <item>
+<title>[!] ZDI-26-1267: 7-Zip CAB LZX Decoder Uninitialized Memory Remote Code Execution Vulnerability</title>
+<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1267/</link>
+<guid isPermaLink="false">cf8e34d6cc03fbc56029d5e40a1d46e42ad7bc77</guid>
+<pubDate>Fri, 11 Dec 2026 06:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1267/">Zero Day Initiative</source>
+<description>[Zero Day Initiative] This vulnerability allows remote attackers to execute arbitrary code on affected installations of 7-Zip. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.0. The following CVEs are assigned: CVE-2026-149744.</description>
+</item>
+<item>
 <title>ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)</title>
 <link>https://isc.sans.edu/diary/rss/33606</link>
 <guid isPermaLink="false">08837c445b2152c6b819ed172ac57a23d76391bf</guid>
@@ -277,6 +529,15 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://therecord.media/cyberattack-hits-czech-interior-ministry">The Record</source>
 <description>[The Record] The Czech Republic suspended a range of government services on Friday, including the issuance of passports, identity cards and driver’s licenses, following a cyberattack on the country’s Interior Ministry.</description>
+</item>
+<item>
+<title>[!] CISA KEV adds CVE-2026-140097: Vite Vite</title>
+<link>https://nvd.nist.gov/vuln/detail/CVE-2026-140097</link>
+<guid isPermaLink="false">f2dcf4c1abd525aac77dd4bc099d696fa948bc64</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+<category>Vulnerabilities &amp; Advisories</category>
+<source url="https://nvd.nist.gov/vuln/detail/CVE-2026-140097">CISA Known Exploited Vulnerabilities</source>
+<description>[CISA Known Exploited Vulnerabilities] Vite Vite: Vite Improper Encoding or Escaping of Output Vulnerability. Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for…</description>
 </item>
 <item>
 <title>[!] Exposed ransomware server reveals 238 compromised FortiGate firewalls</title>
@@ -1096,60 +1357,6 @@
 <category>Breaking News &amp; Breaches</category>
 <source url="https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html">Schneier on Security</source>
 <description>[Schneier on Security] This essay originally appeared in The Guardian . It’s been a crazy week for cryptography and AI. For those who aren’t following the details, cryptography is the complex mathematics of modern secret codes. It’s what lets us do email, banking and other transactions knowing our messages won’t be intercepted in transit. Getting that math right underpins pretty much all of computer security, which affects every aspect of our digital lives. And the same AI systems that have been producing…</description>
-</item>
-<item>
-<title>[!] CISA Adds Six Known Exploited Vulnerabilities to Catalog</title>
-<link>https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog</link>
-<guid isPermaLink="false">a564e34bbfecc6ffdec44587e0a01fc512717949</guid>
-<pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog">CISA Advisories</source>
-<description>[CISA Advisories] CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux Kernel BPF Reuseport Race Condition Vulnerability CVE-2026-131530 Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability CVE-2026-142748 Microsoft .NET Framework Code Injection Vulnerability CVE-2026-144435…</description>
-</item>
-<item>
-<title>[!] NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework</title>
-<link>https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework</link>
-<guid isPermaLink="false">34f134cf661bd59f1d77fd65f5289f0e7b2eb61d</guid>
-<pubDate>Wed, 09 Dec 2026 10:44:57 +0000</pubDate>
-<category>Red Team &amp; Offensive</category>
-<source url="https://www.rapid7.com/blog/post/etr-nemesiis-cve-2026-142748-critical-unauthenticated-remote-code-execution-in-microsoft-net-framework">Rapid7 Blog</source>
-<description>[Rapid7 Blog] Overview On December 8, 2026, Microsoft published a security advisory for CVE-2026-142748 , a critical code injection vulnerability affecting ASP.NET on Microsoft .NET Framework. The vulnerability, dubbed NemesIIS, has a CVSSv3.1 score of 9.8 and is classified as improper control of generation of code ( CWE-94 ). An unauthenticated attacker can send a specially crafted HTTP request to an affected application that uses ASP.NET runtime compilation, and execute code with the permissions of the…</description>
-</item>
-<item>
-<title>ZDI-26-1245: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability</title>
-<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1245/</link>
-<guid isPermaLink="false">12a877ade80d1c4364133a76c263248ba4bf33bb</guid>
-<pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1245/">Zero Day Initiative</source>
-<description>[Zero Day Initiative] This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-140188.</description>
-</item>
-<item>
-<title>[!] ZDI-26-1244: Adobe Acrobat Reader DC Annotation Use-After-Free Remote Code Execution Vulnerability</title>
-<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1244/</link>
-<guid isPermaLink="false">70018feecc242e23a1492a77b063b11f3fe3da00</guid>
-<pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1244/">Zero Day Initiative</source>
-<description>[Zero Day Initiative] This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140185.</description>
-</item>
-<item>
-<title>ZDI-26-1243: Adobe Acrobat Reader DC AGM Out-Of-Bounds Read Information Disclosure Vulnerability</title>
-<link>http://www.zerodayinitiative.com/advisories/ZDI-26-1243/</link>
-<guid isPermaLink="false">c41ac5ff43b83b816a3be38a5d205d749c60785c</guid>
-<pubDate>Wed, 09 Dec 2026 06:00:00 +0000</pubDate>
-<category>Vulnerabilities &amp; Advisories</category>
-<source url="http://www.zerodayinitiative.com/advisories/ZDI-26-1243/">Zero Day Initiative</source>
-<description>[Zero Day Initiative] This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-140178.</description>
-</item>
-<item>
-<title>43 Deepfake Fraud Statistics for 2027: Fake Faces, Real Fraud | Huntress</title>
-<link>https://www.huntress.com/blog/deepfake-fraud-statistics</link>
-<guid isPermaLink="false">a74df4f46aa5d5202bdf5ff96fee93abc0051dfb</guid>
-<pubDate>Wed, 09 Dec 2026 05:00:00 +0000</pubDate>
-<category>Threat Intel &amp; Research</category>
-<source url="https://www.huntress.com/blog/deepfake-fraud-statistics">Huntress Blog</source>
-<description>[Huntress Blog] Get the latest deepfake fraud statistics from Huntress, Gartner, and IBM, plus why verifying requests works better than trying to spot a fake face or voice.</description>
 </item>
 </channel>
 </rss>
